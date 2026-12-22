@@ -1,0 +1,8 @@
+# arbitre configuration: https://arbitre.jdx.dev/config
+profile: correctness
+
+paths:
+  .github/workflows/**/*.yml:
+    ignore:
+      # False positives when shellcheck analyzes GitHub Actions expressions
+      - "shellcheck reported issue.*SC2086"
